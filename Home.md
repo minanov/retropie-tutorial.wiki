@@ -1,1 +1,1 @@
-Welcome to the retropie-tutorial wiki!
+Tutorial on setting up RetroPie on the Raspberry Pi 1.
